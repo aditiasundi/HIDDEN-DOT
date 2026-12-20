@@ -171,6 +171,8 @@ npm run dev
 Open the frontend URL displayed in the terminal.
 
 *Note: Commands may vary depending on the final project structure.*
+ ## final output
+ https://g5wszsf6-5000.inc1.devtunnels.ms/
 
 ## 🔮 Future Scope
 
