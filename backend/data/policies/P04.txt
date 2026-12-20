@@ -1,0 +1,1 @@
+Department budgets must not be exceeded. The available budget is the authorized quarterly amount less committed and spent amounts.

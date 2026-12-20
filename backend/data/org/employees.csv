@@ -1,0 +1,9 @@
+id,name,department,role,manager_id,on_leave,available
+EMP001,Aarav Mehta,IT & AI,department_manager,,0,1
+EMP002,Neha Kapoor,Finance,finance,,0,1
+EMP003,Rohan Iyer,Procurement,procurement,,0,1
+EMP004,Meera Shah,Operations,department_manager,,0,1
+EMP005,Vikram Rao,Director Office,director,,0,1
+EMP006,Ishita Bose,Administration,admin,,0,1
+EMP007,Kabir Sen,Finance,finance_delegate,EMP002,0,1
+EMP008,Tara Joshi,IT & AI,requester,EMP001,0,1

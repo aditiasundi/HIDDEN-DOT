@@ -1,0 +1,4 @@
+id,name,status,approved,category,risk_rating
+V001,TechOrbit Supplies,approved,1,IT Hardware,low
+V002,OfficeValue India,approved,1,General,low
+V003,Unverified Systems,blacklisted,0,IT Hardware,high

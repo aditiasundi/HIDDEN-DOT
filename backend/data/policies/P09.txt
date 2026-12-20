@@ -1,0 +1,1 @@
+Sensitive or consequential access requires explicit human authorisation and a complete audit record.

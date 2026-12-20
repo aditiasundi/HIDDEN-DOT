@@ -1,0 +1,1 @@
+Completed workflows and purchase records must be retained in the system for operational audit purposes.

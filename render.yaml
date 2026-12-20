@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: hidden-dot-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && npm --prefix frontend ci && npm --prefix frontend run build
+    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: PUBLIC_READ_ONLY
+        value: "true"
+      - key: DATABASE_PATH
+        value: /tmp/hidden-dot-demo.db
+      - key: SIMULATION_DATE
+        value: 2026-12-05
+      - key: SLA_HOURS
+        value: "48"

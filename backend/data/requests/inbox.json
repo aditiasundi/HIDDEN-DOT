@@ -1,0 +1,10 @@
+[
+  {
+    "id": "REQ-DEMO-001",
+    "title": "Laptops for AI and ML team",
+    "text": "We need 15 laptops for the AI and ML department. Estimated cost is Rs. 9,00,000. Please arrange before the next semester.",
+    "requester": "Tara Joshi",
+    "department": "IT & AI",
+    "source": "email"
+  }
+]

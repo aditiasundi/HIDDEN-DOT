@@ -1,0 +1,1 @@
+Procurement tasks must meet a 48-hour standard SLA. Approval waiting time must be separately recorded.
